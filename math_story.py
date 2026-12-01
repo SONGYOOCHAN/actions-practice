@@ -10,6 +10,6 @@ def math_story(name: str, x: int, y: int) -> str:
     - 앞뒤 공백이 없다.
     """
     return (
-        f"{name}은(는) 시험 전날 커피 {x}잔과 에너지드링크 {y}캔, "
-        f"총 {add(x, y)}개를 마시고 밤을 새웠다."
+        f"{name}이(가) 치킨 {x}마리를 시키자 친구가 {y}마리를 더 시켜서 "
+        f"모두 {add(x, y)}마리가 되었다."
     )
